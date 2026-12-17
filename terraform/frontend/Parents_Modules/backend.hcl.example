@@ -1,0 +1,5 @@
+# Optional override file if you prefer partial backend config instead of inline backend.tf values.
+resource_group_name  = "rahul-rg"
+storage_account_name = "stgnextops321"
+container_name       = "tfstate"
+key                  = "terraform.tfstate"

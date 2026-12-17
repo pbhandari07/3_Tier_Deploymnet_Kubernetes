@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: nextops-frontend
+  namespace: nextops-frontend
+  labels:
+    app.kubernetes.io/name: nextops-frontend
+    app.kubernetes.io/component: frontend
+    app.kubernetes.io/part-of: nextops
+spec:
+  ingressClassName: webapprouting.kubernetes.azure.com
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: nextops-frontend
+                port:
+                  number: 80

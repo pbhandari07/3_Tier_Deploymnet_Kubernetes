@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nextops-frontend
+  namespace: nextops-frontend
+  labels:
+    app.kubernetes.io/name: nextops-frontend
+    app.kubernetes.io/component: frontend
+    app.kubernetes.io/part-of: nextops
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: nextops-frontend
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP

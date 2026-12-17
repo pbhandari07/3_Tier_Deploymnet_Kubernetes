@@ -1,0 +1,38 @@
+# # Terraform state and local artifacts
+# **/.terraform/
+# *.tfstate
+# *.tfstate.*
+# *.tfplan
+# tfplan
+# crash.log
+# crash.*.log
+# override.tf
+# override.tf.json
+# *_override.tf
+# *_override.tf.json
+# .terraformrc
+# terraform.rc
+
+# # Variable & backend files containing environment-specific IDs or secrets
+# *.tfvars
+# !*.tfvars.example
+# **/backend.hcl
+# !**/*.hcl.example
+
+# # Environment & local secrets
+# .env
+# .env.*
+# !.env.example
+# *.pem
+# *.key
+# *.pfx
+# kubeconfig
+
+# # Rendered temporary Kubernetes manifests
+# k8s/**/rendered/
+
+# # OS & editor files
+# .DS_Store
+# Thumbs.db
+# .vscode/
+# .idea/

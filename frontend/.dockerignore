@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+Dockerfile
+.dockerignore
+README.md
+*.log
+npm-debug.log*
+.env
+.env.*
+.vscode
+.idea
+.DS_Store
